@@ -1,1 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discord Nitro Giveaway</title>
 
+<style>
+body{
+    background:#313338;
+    color:white;
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.box{
+    background:#232428;
+    padding:30px;
+    border-radius:12px;
+    width:330px;
+    text-align:center;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:6px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#5865F2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#4752C4;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>🎉 Discord Nitro Giveaway</h2>
+
+<p>Enter your Discord username to claim your free Nitro.</p>
+
+<form id="claimForm">
+<input type="text" placeholder="Discord Username" required>
+<button>Claim Now</button>
+</form>
+
+</div>
+
+<script>
+document.getElementById("claimForm").onsubmit = function(e){
+    e.preventDefault();
+
+    window.location.href =
+    "https://www.youtube.com/watch?v=E4WlUXrJgy4";
+}
+</script>
+
+</body>
+</html>
